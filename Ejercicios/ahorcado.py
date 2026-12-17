@@ -2,7 +2,6 @@
 #  Escribir un script para jugar al ahorcado. Dada una lista de palabras elegir #  una aleatoriamente para adivinarla en 6 intentos!! Debe recordar las letras  
 #  usadas. ¡Espero que te diviertas jugando!  
 # ******************************************************************************
-
 import random
 
 def choose_word():

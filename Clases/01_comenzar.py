@@ -22,3 +22,4 @@ print("Hola Mundo!")          # Imprime una salida
 nombre=input("Dime tu nombre: ")     # Te pide una entrada, dará un tipo texto
 print("Que tal estás " + nombre + " ?")
 # Python usa sangría para indicar un bloque de código, en lugar de { }
+input("Pulsa enter para salir")
